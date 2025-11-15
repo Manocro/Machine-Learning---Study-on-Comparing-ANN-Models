@@ -1,0 +1,23 @@
+RUN 1:
+Model 1 Validation Accuracy: 0.5780
+Model 2 Validation Accuracy: 0.9770
+Model 3 Validation Accuracy: 0.9975
+Model 4 Validation Accuracy: 0.9560
+
+RUN 2:
+Model 1 Validation Accuracy: 0.5880
+Model 2 Validation Accuracy: 0.9950
+Model 3 Validation Accuracy: 0.9955
+Model 4 Validation Accuracy: 0.9845
+
+RUN 3:
+Model 1 Validation Accuracy: 0.6115
+Model 2 Validation Accuracy: 0.7400
+Model 3 Validation Accuracy: 0.9985
+Model 4 Validation Accuracy: 0.9710
+
+AVG: 
+Model 1 Validation Accuracy avg: 0.5925
+Model 2 Validation Accuracy avg: 0.9040
+Model 3 Validation Accuracy avg: 0.99816 == 0.9982
+Model 4 Validation Accuracy avg: 0.9705
