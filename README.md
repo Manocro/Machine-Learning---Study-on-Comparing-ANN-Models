@@ -1,4 +1,4 @@
-Neural Network Spiral Classification
+## Neural Network Spiral Classification
 This repository contains a comparative analysis and implementation of various neural network architectures designed to classify complex, non-linear spiral datasets. The project explores the impact of network depth, width, and regularization (Dropout) on both quantitative accuracy and the linear separability of latent feature spaces.
 
 ## Project Overview
